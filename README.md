@@ -148,3 +148,4 @@ npm run build
 - QR uploads enforce extension, MIME, Pillow integrity verification, pixel limit, and max file size (5 MB).
 - CSV exports neutralize spreadsheet formula-injection characters (`=`, `+`, `-`, `@`).
 - Backend API keys are never exposed in frontend code or health responses.
+# phishguard_ai
